@@ -1,0 +1,72 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "name": "Larafrique Tips",
+  "theme": "maple",
+  "colors": {
+    "primary": "#FF2D20",
+    "light": "#FFF5F5",
+    "dark": "#18181B"
+  },
+  "navbar": {
+    "primary": {
+      "type": "github",
+      "href": "https://github.com/larafrique/tips"
+    }
+  },
+  "footer": {
+    "socials": {
+      "github": "https://github.com/larafrique/tips",
+      "x": "https://x.com/larafrique",
+      "website": "https://larafrique.com"
+    }
+  },
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Laravel",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": ["laravel/introduction"]
+          },
+          {
+            "group": "Core Concepts",
+            "pages": [
+              "laravel/eloquent",
+              "laravel/collections",
+              "laravel/blade",
+              "laravel/validation"
+            ]
+          },
+          {
+            "group": "Advanced",
+            "pages": [
+              "laravel/best-practices",
+              "laravel/helpers",
+              "laravel/commands",
+              "laravel/tutorials"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "PHP",
+        "groups": [
+          {
+            "group": "Tips & Tricks",
+            "pages": ["php/tips"]
+          }
+        ]
+      },
+      {
+        "tab": "CSS",
+        "groups": [
+          {
+            "group": "Tips & Tricks",
+            "pages": ["css/tips"]
+          }
+        ]
+      }
+    ]
+  }
+}
